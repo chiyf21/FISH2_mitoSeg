@@ -1,6 +1,8 @@
 # Mitochondria segmentation and block inference
 
-Code-only research repository for mitochondrial detection, prompt-based segmentation, SAM2 Video inference, and 3D assembly and repair. It does not contain EM volumes, annotations, trained weights, run outputs, cached features, or generated dashboards.
+Research repository for mitochondrial detection, prompt-based segmentation, SAM2 Video inference, and 3D assembly and repair. Mitochondrial training data and checkpoints are external.
+
+The separate [FISH2 nucleus segmentation pipeline](Nucleus_segmentation/README.md) includes V5 U-Net inference, single-cell 3D cleanup and pretrained weights via Git LFS.
 
 ## Scope
 
@@ -52,8 +54,4 @@ Tests are provided beside relevant code, including `block_inference/test_bundle.
 
 ## Data, weights, and generated files
 
-Keep large or private artifacts outside Git. `.gitignore` excludes common data, checkpoint, cache, and run-output formats. Review ignore rules before adding other file types. Do not add raw EM volumes, masks, model weights, credentials, per-instance result JSON, logs, or HTML panels to a public repository.
-
-## GitHub handoff
-
-This repository is initialized on the 113 server on branch `main`. Files are staged for the initial commit. No Git remote is configured and nothing has been pushed. Set your Git author identity, review `git status`, make the initial commit, add your GitHub remote, and push when ready.
+Keep large or private artifacts outside Git. `.gitignore` excludes common data, checkpoint, cache, and run-output formats. Review ignore rules before adding other file types. The reviewed nucleus inference weights under `Nucleus_segmentation/weights/` use Git LFS. Keep all other checkpoints, raw EM volumes, masks, credentials, per-instance results, logs and dashboards private.

@@ -1,0 +1,6 @@
+*
+!.gitattributes
+!.gitignore
+!SHA256SUMS
+!README.md
+!unet_v5_raw.pt
